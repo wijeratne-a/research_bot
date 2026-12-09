@@ -1,0 +1,14 @@
+---
+description: FI-2Pop CVT-MOME archive invariants for desktop agents
+alwaysApply: true
+---
+
+# CVT-MOME archive
+
+- Behavior `b(x)` is 5D in `[0,1]`: agency/M2M, temporal horizon, protocol/physical depth, verifier asymmetry, counter-positioning.
+- Objectives `f(x)` are 4D in `[0,1]`: anti-tarpit novelty, execution-gap resistance, post-seat economics, conformal feasibility.
+- 60 CVT cells. Centroids from `ribs.archives.k_means_centroids` or local k-means. `CVTArchive(..., centroids=centroids)` only — never `cells`, `custom_centroids`, or `centroid_method`.
+- Feasible iff `f4 >= 0.45` and `f2 >= 0.40`. Infeasible buffer ordered by violation distance.
+- 20% of crossovers pair one infeasible parent with one feasible parent.
+- MOQD score = sum of 4D hypervolumes of occupied feasible fronts vs reference 0.
+- Pydantic-validate before insert.

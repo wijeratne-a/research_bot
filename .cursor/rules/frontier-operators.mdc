@@ -1,0 +1,21 @@
+---
+description: Eight frontier operators and D-UCB selection
+alwaysApply: true
+---
+
+# Frontier operators
+
+Stubs return a structured mutation prompt, not an API call.
+
+1. Cost-collapse complement inversion
+2. Protocol seam and trust-boundary mining
+3. AutoTRIZ contradiction matrix
+4. SIT closed-world inversion
+5. FI-2Pop 2035 wedge crossover
+6. Verbalized sampling tail excavation (Track B)
+7. Recoding-decoding cross-domain perturbation (Track B)
+8. Adversarial verifier's-law mutation
+
+D-UCB: discount gamma in `[0.92, 0.98]`, xi `0.6`, reward in `[0,1]`.
+
+Track B must omit `temperature`, `top_p`, and `top_k`. Track A (logit CFG, residual steering, DRY → EES → XTC) is optional and GPU-free.

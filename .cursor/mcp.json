@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "frontier-grounding": {
+      "command": "uv",
+      "args": ["run", "python", "-m", "mcp_servers.frontier_grounding"],
+      "env": {
+        "USPTO_API_KEY": "",
+        "EDGAR_USER_AGENT": "",
+        "EIA_API_KEY": "",
+        "SEMANTIC_SCHOLAR_API_KEY": "",
+        "GRIDSTATUS_URL": "",
+        "PATSNAP_URL": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+---
+description: Grounding MCP rate limits and no-secret policy
+alwaysApply: true
+---
+
+# Grounding rate limits
+
+Local FastMCP tools return "not configured" when keys are missing. No live calls by default. No secrets in `.cursor/mcp.json`.
+
+- USPTO ODP: concurrency 1
+- EDGAR: <= 8 req/sec plus User-Agent
+- arXiv: 3s between requests
+- Semantic Scholar: 1 req/sec
+- EIA: API key in query string
+- gridstatus and patsnap URLs stay unset placeholders
+
+Never download Anna's Archive, torrents, or paid datasets. Tests must not use the network.
